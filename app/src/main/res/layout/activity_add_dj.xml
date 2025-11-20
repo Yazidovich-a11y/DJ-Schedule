@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0f0f0f"
+    android:padding="20dp"
+    tools:context=".AddDJActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Кнопка назад -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Назад"
+            android:textColor="#8a2be2"
+            android:background="@android:color/transparent"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="➕ ДОБАВИТЬ ДИДЖЕЯ"
+            android:textColor="#8a2be2"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="40dp" />
+
+        <!-- Поле имени -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:boxBackgroundColor="#1f1f1f"
+            app:hintTextColor="#ffffff"
+            app:boxStrokeColor="#8a2be2">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etDJName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Имя диджея"
+                android:textColor="#ffffff"
+                android:textColorHint="#888888" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Поле телеграма -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:boxBackgroundColor="#1f1f1f"
+            app:hintTextColor="#ffffff"
+            app:boxStrokeColor="#8a2be2">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etTelegram"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Телеграм (@username)"
+                android:textColor="#ffffff"
+                android:textColorHint="#888888" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Поле телефона -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="40dp"
+            app:boxBackgroundColor="#1f1f1f"
+            app:hintTextColor="#ffffff"
+            app:boxStrokeColor="#8a2be2">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Телефон (необязательно)"
+                android:textColor="#ffffff"
+                android:textColorHint="#888888" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Кнопка добавления -->
+        <Button
+            android:id="@+id/btnAddDJ"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ДОБАВИТЬ ДИДЖЕЯ"
+            android:backgroundTint="#8a2be2"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:padding="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

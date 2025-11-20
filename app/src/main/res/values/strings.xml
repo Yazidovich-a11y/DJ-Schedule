@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DJ DARKSHINE</string>
+    <string name="admin_panel">👑 Админ Панель</string>
+    <string name="dj_cabinet">🎧 Кабинет ДиДжея</string>
+    <string name="sync">☁️ Синхронизация</string>
+    <string name="add_dj">➕ Добавить ДиДжея</string>
+    <string name="edit_dj">✏️ Редактировать</string>
+    <string name="delete_dj">❌ Удалить</string>
+    <string name="save">💾 Сохранить</string>
+    <string name="cancel">🚫 Отмена</string>
+</resources>

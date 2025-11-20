@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0f0f0f"
+    android:padding="20dp"
+    tools:context=".SyncActivity">
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="← Назад"
+        android:textColor="#8a2be2"
+        android:background="@android:color/transparent"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="☁️ СИНХРОНИЗАЦИЯ"
+        android:textColor="#8a2be2"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Firebase синхронизация -->
+    <Button
+        android:id="@+id/btnSyncCloud"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📡 СИНХРОНИЗИРОВАТЬ С ОБЛАКОМ"
+        android:backgroundTint="#8a2be2"
+        android:textColor="#ffffff"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- JSON экспорт -->
+    <Button
+        android:id="@+id/btnExportJson"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📊 ЭКСПОРТ В JSON"
+        android:backgroundTint="#333333"
+        android:textColor="#8a2be2"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- JSON импорт -->
+    <Button
+        android:id="@+id/btnImportJson"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📥 ИМПОРТ ИЗ JSON"
+        android:backgroundTint="#333333"
+        android:textColor="#8a2be2"
+        android:textSize="16sp"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Статус -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Готов к синхронизации..."
+        android:textColor="#ffffff"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:padding="16dp"
+        android:background="#1a1a1a" />
+
+</LinearLayout>

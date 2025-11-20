@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026728178814",
+    "project_id": "dj-schedule-bc553",
+    "storage_bucket": "dj-schedule-bc553.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026728178814:android:243ee7a1e9c409a2e8942f",
+        "android_client_info": {
+          "package_name": "com.example.dj_schedule"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd4qAq_H95rUVvk1gKN-RInipP0XZckuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
